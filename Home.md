@@ -46,12 +46,11 @@
 
 </td>
 
-
-
 </tr>
 
 <tr>
 
 <td width="1074" height="43" bgcolor="#C0C0C0" align="left" colspan="4" bordercolor="#008000"><font face="Arial" size="2">**Thread safety**: Library is not thread safe by design.  None of static and instance members are guaranteed to be thread safe. In multithreaded environments like ASP.NET, an access to library class members must by synchronized by the client code.</font></td>
+
 
 </tr>
